@@ -1,0 +1,123 @@
+2025-11-08T07:03:35: 2025-11-08 07:03:35 [[32minfo[39m]: 🚀 Initializing Enterprise Trading Bot... {"service":"trading-bot"}
+2025-11-08T07:03:35: 2025-11-08 07:03:35 [[32minfo[39m]: Wallet initialized: 0xB88B7A5a1e045736d917DEB10232FFD66a39370D {"service":"trading-bot"}
+2025-11-08T07:03:35: 2025-11-08 07:03:35 [[32minfo[39m]: Wallet initialized: 0xB88B7A5a1e045736d917DEB10232FFD66a39370D {"service":"trading-bot"}
+2025-11-08T07:03:35: 2025-11-08 07:03:35 [[32minfo[39m]: DexScreener Scanner initialized {"service":"trading-bot"}
+2025-11-08T07:03:35: 2025-11-08 07:03:35 [[32minfo[39m]: ✅ All trading strategies initialized {"service":"trading-bot"}
+2025-11-08T07:03:35: 2025-11-08 07:03:35 [[32minfo[39m]: ✅ Telegram callbacks configured {"service":"trading-bot"}
+2025-11-08T07:03:35: 2025-11-08 07:03:35 [[32minfo[39m]: ✅ Telegram bot initialized {"service":"trading-bot"}
+2025-11-08T07:03:35: 2025-11-08 07:03:35 [[32minfo[39m]: ✅ Enterprise Trading Bot initialized with 10 max positions {"service":"trading-bot"}
+2025-11-08T07:03:35: 2025-11-08 07:03:35 [[32minfo[39m]: 🚀 Starting Enterprise Trading Bot... {"service":"trading-bot"}
+2025-11-08T07:03:35: 2025-11-08 07:03:35 [[32minfo[39m]: 📱 Telegram bot starting in background... {"service":"trading-bot"}
+2025-11-08T07:03:35: 2025-11-08 07:03:35 [[32minfo[39m]: ✅ Telegram bot service started {"service":"trading-bot"}
+2025-11-08T07:03:35: 2025-11-08 07:03:35 [[32minfo[39m]: 📨 Sending startup notification... {"service":"trading-bot"}
+2025-11-08T07:03:36: 2025-11-08 07:03:36 [[32minfo[39m]: 🚀 Enterprise trading started {"service":"trading-bot"}
+2025-11-08T07:03:36: 2025-11-08 07:03:36 [[32minfo[39m]: Callback registered: onNewToken {"service":"trading-bot"}
+2025-11-08T07:03:36: 2025-11-08 07:03:36 [[32minfo[39m]: 🔥 Starting DexScreener hot token scanner... {"service":"trading-bot"}
+2025-11-08T07:03:36: 2025-11-08 07:03:36 [[32minfo[39m]: Found 30 WBNB pairs, filtering... {"service":"trading-bot"}
+2025-11-08T07:03:36: 2025-11-08 07:03:36 [[32minfo[39m]: ✅ DexScreener scanner started - monitoring trending tokens {"service":"trading-bot"}
+2025-11-08T07:03:36: 2025-11-08 07:03:36 [[32minfo[39m]: Starting blockchain scanner... {"service":"trading-bot"}
+2025-11-08T07:03:36: 2025-11-08 07:03:36 [[32minfo[39m]: 🔍 Scanning recent blocks for existing pairs... {"service":"trading-bot"}
+2025-11-08T07:03:36: 2025-11-08 07:03:36 [[32minfo[39m]: Scanning blocks 67445859 to 67445909... {"service":"trading-bot"}
+2025-11-08T07:03:37: 2025-11-08 07:03:37 [[31merror[39m]: Error scanning recent pairs: Error: could not coalesce error (error={ "code": -32600, "message": "Under the Free tier plan, you can make eth_getLogs requests with up to a 10 block range. Based on your parameters, this block range should work: [0x4052463, 0x405246c]. Upgrade to PAYG for expanded block range." }, payload={ "id": 4, "jsonrpc": "2.0", "method": "eth_getLogs", "params": [ { "address": "0xca143ce32fe78f1f7019d7d551a6402fc5350c73", "fromBlock": "0x4052463", "toBlock": "0x4052495", "topics": [ "0x0d3648bd0f6ba80134a33ba9275ac585d9d315f0ad8355cddefde31afa28d0e9" ] } ] }, code=UNKNOWN_ERROR, version=6.15.0) {"service":"trading-bot"}
+2025-11-08T07:03:37: 2025-11-08 07:03:37 [[32minfo[39m]: ✅ Blockchain scanner started - monitoring BSC for new tokens {"service":"trading-bot"}
+2025-11-08T07:03:37: 2025-11-08 07:03:37 [[32minfo[39m]: 🔥 Multi-scanner started - DexScreener + ChainScanner active {"service":"trading-bot"}
+2025-11-08T07:03:37: 2025-11-08 07:03:37 [[32minfo[39m]: ✅ Enterprise Trading Bot started successfully {"service":"trading-bot"}
+2025-11-08T07:03:47: 2025-11-08 07:03:47 [[32minfo[39m]: Found 1 new pairs in blocks 67445917-67445922 {"service":"trading-bot"}
+2025-11-08T07:03:47: 2025-11-08 07:03:47 [[32minfo[39m]: New pair detected: 0x390fb61E880F073b2C1648cf11c2c2FAf64898E9 {"service":"trading-bot"}
+2025-11-08T07:04:07: 2025-11-08 07:04:07 [[32minfo[39m]: Found 30 WBNB pairs, filtering... {"service":"trading-bot"}
+2025-11-08T07:04:37: 2025-11-08 07:04:37 [[32minfo[39m]: Found 30 WBNB pairs, filtering... {"service":"trading-bot"}
+2025-11-08T07:05:06: 2025-11-08 07:05:06 [[32minfo[39m]: Found 30 WBNB pairs, filtering... {"service":"trading-bot"}
+2025-11-08T07:05:24: 2025-11-08 07:05:24 [[32minfo[39m]: 🛑 Trading stopped {"service":"trading-bot"}
+2025-11-08T07:05:28: 2025-11-08 07:05:28 [[32minfo[39m]: 🚀 Enterprise trading started {"service":"trading-bot"}
+2025-11-08T07:05:37: 2025-11-08 07:05:37 [[32minfo[39m]: Found 30 WBNB pairs, filtering... {"service":"trading-bot"}
+2025-11-08T07:06:07: 2025-11-08 07:06:07 [[32minfo[39m]: Found 30 WBNB pairs, filtering... {"service":"trading-bot"}
+2025-11-08T07:06:36: 2025-11-08 07:06:36 [[32minfo[39m]: Found 30 WBNB pairs, filtering... {"service":"trading-bot"}
+2025-11-08T07:06:37: 2025-11-08 07:06:37 [[32minfo[39m]: Found 1 new pairs in blocks 67446144-67446149 {"service":"trading-bot"}
+2025-11-08T07:06:37: 2025-11-08 07:06:37 [[32minfo[39m]: New pair detected: 0x4Df9863ba2F74224b3C5B5860De614411E5579B1 {"service":"trading-bot"}
+2025-11-08T07:06:37: 2025-11-08 07:06:37 [[32minfo[39m]: New token found: 阿贝贝 (0x3F71E40fa202468c7Ea51c0015569DAAAb49933B) {"service":"trading-bot"}
+2025-11-08T07:06:37: 2025-11-08 07:06:37 [[32minfo[39m]: 🔍 Analyzing token from ⛓️ Chain: 阿贝贝 (0x3F71...933B) {"service":"trading-bot"}
+2025-11-08T07:06:37: 2025-11-08 07:06:37 [[32minfo[39m]: Analyzing contract: 0x3F71E40fa202468c7Ea51c0015569DAAAb49933B {"service":"trading-bot"}
+2025-11-08T07:06:39: 2025-11-08 07:06:39 [[32minfo[39m]: Contract analysis complete. Score: 25/100 {"service":"trading-bot"}
+2025-11-08T07:07:07: 2025-11-08 07:07:07 [[33mwarn[39m]: Polling error: Error: could not coalesce error (error={ "code": -32000, "message": "invalid block range params" }, payload={ "id": 109, "jsonrpc": "2.0", "method": "eth_getLogs", "params": [ { "address": "0xca143ce32fe78f1f7019d7d551a6402fc5350c73", "fromBlock": "0x40525a8", "toBlock": "0x40525ad", "topics": [ "0x0d3648bd0f6ba80134a33ba9275ac585d9d315f0ad8355cddefde31afa28d0e9" ] } ] }, code=UNKNOWN_ERROR, version=6.15.0) {"service":"trading-bot"}
+2025-11-08T07:07:07: 2025-11-08 07:07:07 [[32minfo[39m]: Found 30 WBNB pairs, filtering... {"service":"trading-bot"}
+2025-11-08T07:07:36: 2025-11-08 07:07:36 [[32minfo[39m]: Found 30 WBNB pairs, filtering... {"service":"trading-bot"}
+2025-11-08T07:07:37: 2025-11-08 07:07:37 [[32minfo[39m]: Found 1 new pairs in blocks 67446224-67446229 {"service":"trading-bot"}
+2025-11-08T07:07:37: 2025-11-08 07:07:37 [[32minfo[39m]: New pair detected: 0xF3ea976023FdB5524f4310e83565C70028408816 {"service":"trading-bot"}
+2025-11-08T07:07:37: 2025-11-08 07:07:37 [[32minfo[39m]: New token found: 🐱猫猫人生 (0x5EE9d151617acC6666836e131232E0039085fE72) {"service":"trading-bot"}
+2025-11-08T07:07:37: 2025-11-08 07:07:37 [[32minfo[39m]: 🔍 Analyzing token from ⛓️ Chain: 🐱猫猫人生 (0x5EE9...fE72) {"service":"trading-bot"}
+2025-11-08T07:07:38: 2025-11-08 07:07:38 [[32minfo[39m]: Analyzing contract: 0x5EE9d151617acC6666836e131232E0039085fE72 {"service":"trading-bot"}
+2025-11-08T07:07:40: 2025-11-08 07:07:40 [[32minfo[39m]: Contract analysis complete. Score: 25/100 {"service":"trading-bot"}
+2025-11-08T07:08:07: 2025-11-08 07:08:07 [[32minfo[39m]: Found 30 WBNB pairs, filtering... {"service":"trading-bot"}
+2025-11-08T07:08:37: 2025-11-08 07:08:37 [[32minfo[39m]: Found 30 WBNB pairs, filtering... {"service":"trading-bot"}
+2025-11-08T07:09:06: 2025-11-08 07:09:06 [[32minfo[39m]: Found 30 WBNB pairs, filtering... {"service":"trading-bot"}
+2025-11-08T07:09:17: 2025-11-08 07:09:17 [[32minfo[39m]: Found 1 new pairs in blocks 67446357-67446362 {"service":"trading-bot"}
+2025-11-08T07:09:17: 2025-11-08 07:09:17 [[32minfo[39m]: New pair detected: 0xA20C10f762d33cBa614A2fd20Bdf77c412286602 {"service":"trading-bot"}
+2025-11-08T07:09:17: 2025-11-08 07:09:17 [[32minfo[39m]: New token found: BNBet (0xBE597B587de1b7b02621069ecbE61E85EC249A5E) {"service":"trading-bot"}
+2025-11-08T07:09:17: 2025-11-08 07:09:17 [[32minfo[39m]: 🔍 Analyzing token from ⛓️ Chain: BNBet (0xBE59...9A5E) {"service":"trading-bot"}
+2025-11-08T07:09:18: 2025-11-08 07:09:18 [[32minfo[39m]: Analyzing contract: 0xBE597B587de1b7b02621069ecbE61E85EC249A5E {"service":"trading-bot"}
+2025-11-08T07:09:18: 2025-11-08 07:09:18 [[32minfo[39m]: Contract analysis complete. Score: 0/100 {"service":"trading-bot"}
+2025-11-08T07:09:37: 2025-11-08 07:09:37 [[32minfo[39m]: Found 30 WBNB pairs, filtering... {"service":"trading-bot"}
+2025-11-08T07:10:07: 2025-11-08 07:10:07 [[32minfo[39m]: Found 30 WBNB pairs, filtering... {"service":"trading-bot"}
+2025-11-08T07:10:37: 2025-11-08 07:10:37 [[32minfo[39m]: Found 30 WBNB pairs, filtering... {"service":"trading-bot"}
+2025-11-08T07:11:07: 2025-11-08 07:11:07 [[32minfo[39m]: Found 30 WBNB pairs, filtering... {"service":"trading-bot"}
+2025-11-08T07:11:37: 2025-11-08 07:11:37 [[32minfo[39m]: Found 30 WBNB pairs, filtering... {"service":"trading-bot"}
+2025-11-08T07:12:07: 2025-11-08 07:12:07 [[32minfo[39m]: Found 30 WBNB pairs, filtering... {"service":"trading-bot"}
+2025-11-08T07:12:36: 2025-11-08 07:12:36 [[32minfo[39m]: Found 30 WBNB pairs, filtering... {"service":"trading-bot"}
+2025-11-08T07:12:57: 2025-11-08 07:12:57 [[32minfo[39m]: Found 1 new pairs in blocks 67446651-67446656 {"service":"trading-bot"}
+2025-11-08T07:12:57: 2025-11-08 07:12:57 [[32minfo[39m]: New pair detected: 0xe071420F1057b3d17bDF166349e5941436f3C745 {"service":"trading-bot"}
+2025-11-08T07:12:57: 2025-11-08 07:12:57 [[32minfo[39m]: New token found: AMAI (0x926B8cA11565dC211Cc10744BF494d8b579b15a6) {"service":"trading-bot"}
+2025-11-08T07:12:57: 2025-11-08 07:12:57 [[32minfo[39m]: 🔍 Analyzing token from ⛓️ Chain: AMAI (0x926B...15a6) {"service":"trading-bot"}
+2025-11-08T07:12:58: 2025-11-08 07:12:58 [[32minfo[39m]: Analyzing contract: 0x926B8cA11565dC211Cc10744BF494d8b579b15a6 {"service":"trading-bot"}
+2025-11-08T07:12:58: 2025-11-08 07:12:58 [[32minfo[39m]: Contract analysis complete. Score: 0/100 {"service":"trading-bot"}
+2025-11-08T07:13:07: 2025-11-08 07:13:07 [[32minfo[39m]: Found 30 WBNB pairs, filtering... {"service":"trading-bot"}
+2025-11-08T07:13:27: 2025-11-08 07:13:27 [[32minfo[39m]: Found 2 new pairs in blocks 67446691-67446696 {"service":"trading-bot"}
+2025-11-08T07:13:27: 2025-11-08 07:13:27 [[32minfo[39m]: New pair detected: 0xF6A909973108b3421482B7dB6D063d6527d7cFD4 {"service":"trading-bot"}
+2025-11-08T07:13:27: 2025-11-08 07:13:27 [[32minfo[39m]: New token found: GPUP (0x989Ca1c23150435AD7012fd6B47DDcC9b18bddAF) {"service":"trading-bot"}
+2025-11-08T07:13:27: 2025-11-08 07:13:27 [[32minfo[39m]: 🔍 Analyzing token from ⛓️ Chain: GPUP (0x989C...ddAF) {"service":"trading-bot"}
+2025-11-08T07:13:28: 2025-11-08 07:13:28 [[32minfo[39m]: Analyzing contract: 0x989Ca1c23150435AD7012fd6B47DDcC9b18bddAF {"service":"trading-bot"}
+2025-11-08T07:13:29: 2025-11-08 07:13:29 [[32minfo[39m]: Contract analysis complete. Score: 25/100 {"service":"trading-bot"}
+2025-11-08T07:13:29: 2025-11-08 07:13:29 [[32minfo[39m]: New pair detected: 0x74d238A5fd6443c7fE36eA056978a51b930D2F1a {"service":"trading-bot"}
+2025-11-08T07:13:29: 2025-11-08 07:13:29 [[32minfo[39m]: New token found: 🗽自由女神 (0xDd64c963a02Da359032e615C1c01Ca19A391604c) {"service":"trading-bot"}
+2025-11-08T07:13:29: 2025-11-08 07:13:29 [[32minfo[39m]: 🔍 Analyzing token from ⛓️ Chain: 🗽自由女神 (0xDd64...604c) {"service":"trading-bot"}
+2025-11-08T07:13:30: 2025-11-08 07:13:30 [[32minfo[39m]: Analyzing contract: 0xDd64c963a02Da359032e615C1c01Ca19A391604c {"service":"trading-bot"}
+2025-11-08T07:13:30: 2025-11-08 07:13:30 [[32minfo[39m]: Contract analysis complete. Score: 25/100 {"service":"trading-bot"}
+2025-11-08T07:13:36: 2025-11-08 07:13:36 [[32minfo[39m]: Found 30 WBNB pairs, filtering... {"service":"trading-bot"}
+2025-11-08T07:14:07: 2025-11-08 07:14:07 [[32minfo[39m]: Found 1 new pairs in blocks 67446744-67446749 {"service":"trading-bot"}
+2025-11-08T07:14:07: 2025-11-08 07:14:07 [[32minfo[39m]: New pair detected: 0xedE72B32E8077bAf63531d9eb1bE08F9727564B4 {"service":"trading-bot"}
+2025-11-08T07:14:07: 2025-11-08 07:14:07 [[32minfo[39m]: Found 30 WBNB pairs, filtering... {"service":"trading-bot"}
+2025-11-08T07:14:37: 2025-11-08 07:14:37 [[32minfo[39m]: Found 30 WBNB pairs, filtering... {"service":"trading-bot"}
+2025-11-08T07:14:48: 2025-11-08 07:14:48 [[32minfo[39m]: 🚀 Initializing Enterprise Trading Bot... {"service":"trading-bot"}
+2025-11-08T07:14:48: 2025-11-08 07:14:48 [[32minfo[39m]: Wallet initialized: 0xB88B7A5a1e045736d917DEB10232FFD66a39370D {"service":"trading-bot"}
+2025-11-08T07:14:48: 2025-11-08 07:14:48 [[32minfo[39m]: Wallet initialized: 0xB88B7A5a1e045736d917DEB10232FFD66a39370D {"service":"trading-bot"}
+2025-11-08T07:14:48: 2025-11-08 07:14:48 [[32minfo[39m]: DexScreener Scanner initialized {"service":"trading-bot"}
+2025-11-08T07:14:48: 2025-11-08 07:14:48 [[32minfo[39m]: ✅ All trading strategies initialized {"service":"trading-bot"}
+2025-11-08T07:14:48: 2025-11-08 07:14:48 [[32minfo[39m]: ✅ Telegram callbacks configured {"service":"trading-bot"}
+2025-11-08T07:14:48: 2025-11-08 07:14:48 [[32minfo[39m]: ✅ Telegram bot initialized {"service":"trading-bot"}
+2025-11-08T07:14:48: 2025-11-08 07:14:48 [[32minfo[39m]: ✅ Enterprise Trading Bot initialized with 10 max positions {"service":"trading-bot"}
+2025-11-08T07:14:48: 2025-11-08 07:14:48 [[32minfo[39m]: 🚀 Starting Enterprise Trading Bot... {"service":"trading-bot"}
+2025-11-08T07:14:48: 2025-11-08 07:14:48 [[32minfo[39m]: 📱 Telegram bot starting in background... {"service":"trading-bot"}
+2025-11-08T07:14:48: 2025-11-08 07:14:48 [[32minfo[39m]: ✅ Telegram bot service started {"service":"trading-bot"}
+2025-11-08T07:14:48: 2025-11-08 07:14:48 [[32minfo[39m]: 📨 Sending startup notification... {"service":"trading-bot"}
+2025-11-08T07:14:49: 2025-11-08 07:14:49 [[32minfo[39m]: 🚀 Enterprise trading started {"service":"trading-bot"}
+2025-11-08T07:14:49: 2025-11-08 07:14:49 [[32minfo[39m]: Callback registered: onNewToken {"service":"trading-bot"}
+2025-11-08T07:14:49: 2025-11-08 07:14:49 [[32minfo[39m]: 🔥 Starting DexScreener hot token scanner... {"service":"trading-bot"}
+2025-11-08T07:14:50: 2025-11-08 07:14:50 [[32minfo[39m]: Found 30 WBNB pairs, filtering... {"service":"trading-bot"}
+2025-11-08T07:14:50: 2025-11-08 07:14:50 [[32minfo[39m]: ✅ DexScreener scanner started - monitoring trending tokens {"service":"trading-bot"}
+2025-11-08T07:14:50: 2025-11-08 07:14:50 [[32minfo[39m]: Starting blockchain scanner... {"service":"trading-bot"}
+2025-11-08T07:14:50: 2025-11-08 07:14:50 [[32minfo[39m]: 🔍 Scanning recent blocks for existing pairs... {"service":"trading-bot"}
+2025-11-08T07:14:50: 2025-11-08 07:14:50 [[32minfo[39m]: Scanning blocks 67446757 to 67446807... {"service":"trading-bot"}
+2025-11-08T07:14:50: 2025-11-08 07:14:50 [[31merror[39m]: Error scanning recent pairs: Error: could not coalesce error (error={ "code": -32600, "message": "Under the Free tier plan, you can make eth_getLogs requests with up to a 10 block range. Based on your parameters, this block range should work: [0x40527e5, 0x40527ee]. Upgrade to PAYG for expanded block range." }, payload={ "id": 4, "jsonrpc": "2.0", "method": "eth_getLogs", "params": [ { "address": "0xca143ce32fe78f1f7019d7d551a6402fc5350c73", "fromBlock": "0x40527e5", "toBlock": "0x4052817", "topics": [ "0x0d3648bd0f6ba80134a33ba9275ac585d9d315f0ad8355cddefde31afa28d0e9" ] } ] }, code=UNKNOWN_ERROR, version=6.15.0) {"service":"trading-bot"}
+2025-11-08T07:14:50: 2025-11-08 07:14:50 [[32minfo[39m]: ✅ Blockchain scanner started - monitoring BSC for new tokens {"service":"trading-bot"}
+2025-11-08T07:14:50: 2025-11-08 07:14:50 [[32minfo[39m]: 🔥 Multi-scanner started - DexScreener + ChainScanner active {"service":"trading-bot"}
+2025-11-08T07:14:50: 2025-11-08 07:14:50 [[32minfo[39m]: ✅ Enterprise Trading Bot started successfully {"service":"trading-bot"}
+2025-11-08T07:15:20: 2025-11-08 07:15:20 [[32minfo[39m]: Found 30 WBNB pairs, filtering... {"service":"trading-bot"}
+2025-11-08T07:15:50: 2025-11-08 07:15:50 [[32minfo[39m]: Found 30 WBNB pairs, filtering... {"service":"trading-bot"}
+2025-11-08T07:16:20: 2025-11-08 07:16:20 [[32minfo[39m]: Found 30 WBNB pairs, filtering... {"service":"trading-bot"}
+2025-11-08T07:16:50: 2025-11-08 07:16:50 [[32minfo[39m]: Found 1 new pairs in blocks 67446962-67446967 {"service":"trading-bot"}
+2025-11-08T07:16:50: 2025-11-08 07:16:50 [[32minfo[39m]: New pair detected: 0x00B7eEBaF04E3202827c344081B47014d5c9FD5A {"service":"trading-bot"}
+2025-11-08T07:16:50: 2025-11-08 07:16:50 [[32minfo[39m]: New token found: 🍟KFC (0xDCF035DD9A6d5a7f21CA258f721F6675d34400bb) {"service":"trading-bot"}
+2025-11-08T07:16:50: 2025-11-08 07:16:50 [[32minfo[39m]: 🔍 Analyzing token from ⛓️ Chain: 🍟KFC (0xDCF0...00bb) {"service":"trading-bot"}
+2025-11-08T07:16:50: 2025-11-08 07:16:50 [[32minfo[39m]: Found 30 WBNB pairs, filtering... {"service":"trading-bot"}
+2025-11-08T07:16:51: 2025-11-08 07:16:51 [[32minfo[39m]: Analyzing contract: 0xDCF035DD9A6d5a7f21CA258f721F6675d34400bb {"service":"trading-bot"}
+2025-11-08T07:16:51: 2025-11-08 07:16:51 [[32minfo[39m]: Contract analysis complete. Score: 25/100 {"service":"trading-bot"}
+2025-11-08T07:17:20: 2025-11-08 07:17:20 [[32minfo[39m]: Found 30 WBNB pairs, filtering... {"service":"trading-bot"}

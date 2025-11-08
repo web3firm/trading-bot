@@ -1,0 +1,31 @@
+{
+  "name": "trading-bot",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "ai:start": "bash start-ai.sh",
+    "clean": "rm -rf dist/ logs/ node_modules/.cache",
+    "deploy": "./deploy.sh",
+    "pm2:start": "pm2 start ecosystem.config.cjs",
+    "pm2:stop": "pm2 stop trading-bot",
+    "pm2:restart": "pm2 restart trading-bot",
+    "pm2:logs": "pm2 logs trading-bot",
+    "pm2:status": "pm2 status",
+    "pm2:monit": "pm2 monit"
+  },
+  "dependencies": {
+    "axios": "^1.7.0",
+    "dotenv": "^16.3.1",
+    "ethers": "^6.9.0",
+    "telegraf": "^4.16.2",
+    "winston": "^3.10.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.4.0",
+    "tsx": "^4.7.0"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "defaultChain": "bsc",
+  "tradingMode": "MULTI_TOKEN",
+  "slippage": 0.02,
+  "tradeAmountBNB": 0.01,
+  "gasLimit": 500000,
+  "enableMultiTimeframe": true,
+  "enableDynamicRisk": true,
+  "enableSmartOrders": true,
+  "multiToken": {
+    "enabled": true,
+    "baseCurrency": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+    "stablecoin": "0x55d398326f99059fF775485246999027B3197955",
+    "maxActiveTokens": 10,
+    "minLiquidityUSD": 50000,
+    "maxMarketCapUSD": 100000000,
+    "excludeTokens": [
+      "0x0000000000000000000000000000000000000000"
+    ],
+    "preferredTokens": [
+      "0x1d2f0da169ceb9fc7b3144628db156f3f6c60dbe",
+      "0x2170ed0880ac9a755fd29b2688956bd959f933f8",
+      "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d"
+    ]
+  },
+  "riskManagement": {
+    "maxTradeSize": 0.01,
+    "maxDailyLoss": 0.05,
+    "maxDrawdown": 20,
+    "minBalanceReserve": 0.01,
+    "stopLossPercentage": 5,
+    "takeProfitPercentage": 10,
+    "maxPositions": 10,
+    "positionSizing": "dynamic"
+  },
+  "strategies": {
+    "rsi": {
+      "enabled": true,
+      "period": 14,
+      "oversold": 30,
+      "overbought": 70
+    },
+    "macd": {
+      "enabled": true,
+      "fastPeriod": 12,
+      "slowPeriod": 26,
+      "signalPeriod": 9
+    },
+    "bollingerBands": {
+      "enabled": true,
+      "period": 20,
+      "stdDevMultiplier": 2
+    },
+    "ai": {
+      "enabled": true,
+      "serverUrl": "http://localhost:5000"
+    }
+  },
+  "trading": {
+    "checkIntervalSeconds": 30,
+    "minSignalStrength": 60,
+    "enableAutoTrading": true,
+    "scanForNewTokens": true,
+    "scanIntervalMinutes": 5
+  },
+  "enterprise": {
+    "autoScan": true,
+    "minSafetyScore": 75,
+    "maxBuyTax": 5,
+    "maxSellTax": 5,
+    "minLiquidityBNB": 5,
+    "autoTrade": true,
+    "honeypotCheck": true,
+    "contractVerification": true
+  }
+}
